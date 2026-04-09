@@ -1,0 +1,23 @@
+<h2>Cadastro de Produtos</h2>
+<p>Lista de produtos cadastrados no sistema.</p>
+
+<po-button
+  p-label="Adicionar Produto"
+  p-kind="primary"
+  p-icon="fa fa-check-circle"
+  (p-click)="adicionarProduto()">
+</po-button>
+<po-button
+  p-label="Adicionar Produto"
+  p-icon="po-icon-plus"
+  (p-click)="adicionarProduto()">
+</po-button>
+
+<br /><br />
+
+<po-table
+  [p-columns]="columns"
+  [p-items]="produtos"
+  p-striped="true"
+  p-sort="true">
+</po-table>
